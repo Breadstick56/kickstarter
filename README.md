@@ -65,15 +65,17 @@ Ils peuvent consommer un filme qui va les intéresser
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
+<img width="1920" height="1080" alt="sin_kaizer_moodboard" src="https://github.com/user-attachments/assets/572ecafc-f330-44e1-a779-e52106fb9331" />
 
 
 
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et le générique) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Vibe Twilight ou journée ensoileillée
+    - Quel est le lien avec le projet?  L'histoire est content au début mais devient triste et dramatique à la fin
+- Typographies (au moins 2 graisses, pour le titre et le générique) : Biome Regular et bold
+    - Quel est le lien avec le projet? Air moderne (21 siecle)
+- Ambiance sonore et musique : Sons tristes et dramatiques
 
 ## 4. Le scénarimage
 
@@ -89,56 +91,56 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Faire le storyboard
+- Tâche : Trouver les acteurs
+- Tâche : Synopsis
 - Intervenants : ...
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : Plan sur les scènes de l'histoire
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Enregistrer les voix des acteurs
+- Tâche : Animer les scènes
+- Tâche : Faire des effets de sons
 - Intervenants : ...
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : Vidéo et audio à mélanger
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Monter les scènes et les sons
+- Tâche : Faire des effets visuels 
+- Tâche : Mixage
 - Intervenants : ...
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : Film complet
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Faire une publicité
+- Tâche : Faire un trailer
+- Tâche : Montrer le filme au cinéma
 - Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Livrable (ou mesure de succès) : Dans le box office
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Trouver les acteurs pour une studio indie (solution : Agir dans le filme moi même ou avec des amis)
+- Risque 2 : Le filme n'a pas succès au box office (solution : Faire le 2e filme selon les recommandations des spectateurs)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Film principal |
+| 2 | Second filme, affrontation finale de Michel et Champignon |
+| 3 | Troisième filme, spin off enfant du champignon|
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Publicité (pourquoi elle rejoint le public cible : Les filmes sont souvent promues avec des publicités, tu t'ennuies lors d'une vidéo et tu voies une vidéo plus intéressantes)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : Mon propre IP
+- Ce qui le distingue de la concurrence : Parle d'un sujet très inconnue (banane gros michel)
+- Pourquoi il pourrait attirer des contributeurs : Film intéressant qui met la vraie vie et la fiction ensemble
 
 ## 8. Sources et crédits
 
