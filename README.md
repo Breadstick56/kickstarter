@@ -65,16 +65,23 @@ Ils peuvent consommer un filme qui va les intéresser
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
-<img width="1920" height="1080" alt="sin_kaizer_moodboard" src="https://github.com/user-attachments/assets/572ecafc-f330-44e1-a779-e52106fb9331" />
+<img width="1920" height="1080" alt="sin_kaizer_moodboard_domaine" src="https://github.com/user-attachments/assets/f85901c0-e26e-49e8-88df-b88b6cc82cdc" />
 
 
 
 
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Vibe Twilight ou journée ensoileillée
+
+
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Vibe Twilight ou ambiance de film d'action
     - Quel est le lien avec le projet?  L'histoire est content au début mais devient triste et dramatique à la fin
-- Typographies (au moins 2 graisses, pour le titre et le générique) : Biome Regular et bold
-    - Quel est le lien avec le projet? Air moderne (21 siecle)
+- Typographies (au moins 2 graisses, pour le titre et le générique) : Bebas neue regular et isolated regular
+
+
+
+
+- 
+    - Quel est le lien avec le projet? Air dramatique
 - Ambiance sonore et musique : Sons tristes et dramatiques
 
 ## 4. Le scénarimage
@@ -84,8 +91,12 @@ Insérez l'image ici
 Insérez l'image ici
 
 - Scène 1 : ... (cadrage, éclairage, son)
-- Scène 2 : ...
-- Scène 3 : ...
+  <img width="1920" height="1080" alt="sin_kaizer_scene1_domaine" src="https://github.com/user-attachments/assets/55278535-f327-4fe8-b5a5-91ae5010a589" />
+
+- Scène 2 : <img width="1920" height="1080" alt="sin_kaizer_scene2" src="https://github.com/user-attachments/assets/2db2069c-3be4-4997-a060-3346efda609e" />
+
+- Scène 3 : <img width="1920" height="1080" alt="sin_kaizer_scene3" src="https://github.com/user-attachments/assets/b0cdab88-f7af-44b6-93b0-065436c50aaa" />
+
 
 ## 5. Le plan de développement
 
@@ -115,7 +126,8 @@ Insérez l'image ici
 
 ### Opération
 
-- Tâche : Faire une publicité
+- Tâche : Faire une publicité<img width="1920" height="1080" alt="sin_kaizer_scene1_domaine" src="https://github.com/user-attachments/assets/6bd4dca8-4259-4c42-b0cc-8b2f9192890e" />
+
 - Tâche : Faire un trailer
 - Tâche : Montrer le filme au cinéma
 - Intervenants : ...
@@ -145,5 +157,8 @@ Insérez l'image ici
 ## 8. Sources et crédits
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- Tout les images sauf les images de filmes: Moi
+- 2 Images de Twilight: Catherine Hardwicke
+- 3 images de Enter the Dragon: Robert scouse
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : ...  
