@@ -64,7 +64,7 @@ Ils peuvent consommer un filme qui va les intéresser
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+
 <img width="1920" height="1080" alt="sin_kaizer_moodboard_domaine" src="https://github.com/user-attachments/assets/f85901c0-e26e-49e8-88df-b88b6cc82cdc" />
 
 
@@ -88,7 +88,7 @@ Insérez l'image ici
 
 <!-- Les scènes clés -->
 
-Insérez l'image ici
+
 
 - Scène 1 : ... (cadrage, éclairage, son)
   <img width="1920" height="1080" alt="sin_kaizer_scene1_domaine" src="https://github.com/user-attachments/assets/55278535-f327-4fe8-b5a5-91ae5010a589" />
