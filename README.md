@@ -1,4 +1,4 @@
-# kickstarter
+# Projet synthèse
 
 
 # Titre du film ou de la série
