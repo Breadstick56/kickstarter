@@ -128,7 +128,8 @@ Ils peuvent consommer un filme qui va les intéresser
 
 ### Opération
 
-- Tâche : Faire une publicité<img width="1920" height="1080" alt="sin_kaizer_scene1_domaine" src="https://github.com/user-attachments/assets/6bd4dca8-4259-4c42-b0cc-8b2f9192890e" />
+- Tâche : Faire une publicité
+- 
 
 - Tâche : Faire un trailer
 - Tâche : Montrer le filme au cinéma
