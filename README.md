@@ -21,7 +21,9 @@ Ce qui est important pour ce public : ...  Histoire dramatique et émotive
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |Attack on Titan|Pertes de personnages qu'on aime|Ce n'étais qu'un film|Retour dans le temps|
-|Jojo's bizarre adventure | Pouvoirs surnaturels| Personnages esthétiquements similaires | Personnages très différents (humains, champignongs)|
+
+|Jojo's bizarre adventure | Pouvoirs surnaturels| Personnages esthétiquements similaires | Personnages très différents (humains, champignons)|
+
 | Scott Pilgrim vs the world| Évolution des personnages très intéressants | Personnages ne sont pas très moralement bons |L'histoire aurait une mauvaise fin |
 
 ## 2. Le concept
@@ -105,23 +107,23 @@ Ils peuvent consommer un filme qui va les intéresser
 - Tâche : Faire le storyboard
 - Tâche : Trouver les acteurs
 - Tâche : Synopsis
-- Intervenants : ...
+- Intervenants : Scénariste et directeur de casting.
 - Livrable de fin de phase : Plan sur les scènes de l'histoire
 
 ### Production
 
 - Tâche : Enregistrer les voix des acteurs
-- Tâche : Animer les scènes
+- Tâche : Tourner les scènes
 - Tâche : Faire des effets de sons
-- Intervenants : ...
-- Livrable de fin de phase : Vidéo et audio à mélanger
+- Intervenants : Acteurs, Équipe de film(costumes,lumières,caméras)
+- Livrable de fin de phase : Film tourné
 
 ### Postproduction
 
 - Tâche : Monter les scènes et les sons
 - Tâche : Faire des effets visuels 
 - Tâche : Mixage
-- Intervenants : ...
+- Intervenants : Techniciens en audiovisuel
 - Livrable de fin de phase : Film complet
 
 ### Opération
@@ -130,7 +132,7 @@ Ils peuvent consommer un filme qui va les intéresser
 
 - Tâche : Faire un trailer
 - Tâche : Montrer le filme au cinéma
-- Intervenants : ...
+- Intervenants : Techniciens en audiovisuel, travailleurs de cinéma
 - Livrable (ou mesure de succès) : Dans le box office
 
 ### Les risques
@@ -158,7 +160,7 @@ Ils peuvent consommer un filme qui va les intéresser
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - Tout les images sauf les images de filmes: Moi
-- 2 Images de Twilight: Catherine Hardwicke
-- 3 images de Enter the Dragon: Robert scouse
+- 2 Images de Twilight: Summit Entertainment
+- 3 images de Enter the Dragon: Warner Bros
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : ...  
