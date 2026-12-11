@@ -93,9 +93,13 @@ Ils peuvent consommer un filme qui va les intéresser
 
 
 - Scène 1 : ... (cadrage, éclairage, son)
-  <img width="1920" height="1080" alt="sin_kaizer_scene1_domaine" src="https://github.com/user-attachments/assets/55278535-f327-4fe8-b5a5-91ae5010a589" />
+   <img width="1920" height="1080" alt="sin_kaizer_si" src="https://github.com/user-attachments/assets/5124b019-af44-447e-bce9-7e55bc45de91" />
 
-- Scène 2 : <img width="1920" height="1080" alt="sin_kaizer_scene2" src="https://github.com/user-attachments/assets/2db2069c-3be4-4997-a060-3346efda609e" />
+
+
+- Scène 2 :  <img width="1920" height="1080" alt="sin_kaizer_scene1_domaine" src="https://github.com/user-attachments/assets/55278535-f327-4fe8-b5a5-91ae5010a589" />
+
+
 - Scène 3:<img width="1920" height="1080" alt="sin_kaizer_revirement" src="https://github.com/user-attachments/assets/6b05469a-361d-4cff-a098-04cbf762c043" />
 
 
