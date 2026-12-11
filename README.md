@@ -96,8 +96,10 @@ Ils peuvent consommer un filme qui va les intéresser
   <img width="1920" height="1080" alt="sin_kaizer_scene1_domaine" src="https://github.com/user-attachments/assets/55278535-f327-4fe8-b5a5-91ae5010a589" />
 
 - Scène 2 : <img width="1920" height="1080" alt="sin_kaizer_scene2" src="https://github.com/user-attachments/assets/2db2069c-3be4-4997-a060-3346efda609e" />
+- Scène 3:<img width="1920" height="1080" alt="sin_kaizer_revirement" src="https://github.com/user-attachments/assets/6b05469a-361d-4cff-a098-04cbf762c043" />
 
-- Scène 3 : <img width="1920" height="1080" alt="sin_kaizer_scene3" src="https://github.com/user-attachments/assets/b0cdab88-f7af-44b6-93b0-065436c50aaa" />
+
+- Scène 4 : <img width="1920" height="1080" alt="sin_kaizer_scene3" src="https://github.com/user-attachments/assets/b0cdab88-f7af-44b6-93b0-065436c50aaa" />
 
 
 ## 5. Le plan de développement
